@@ -26,6 +26,8 @@ push to THOR repository
 
 TBD: 
 tagging
+push the tags
+document the release (release notes)
 
 
 Viola!
