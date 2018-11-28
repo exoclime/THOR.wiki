@@ -27,7 +27,6 @@ Description of files and folders
 - `profx_driver.cu`: ESP physics step computation function
 - `profx_conservation.cu`: ESP conservation computation function
 - `esp_output.cu`: ESP output of state to disk function
-
 - `simulation_setup.cu`: helper class holding simulation parameters
 - `reduction_add.cu`: function to apply reduction sum on arrays on device.
 - `phy_modules_device.cu`: physics modules helper 
