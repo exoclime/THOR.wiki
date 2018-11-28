@@ -13,9 +13,9 @@ add the dev repository as another remote
 
     git remote add dev git@github.com:exoclime/THOR-dev.git
 
-pull the dev repository
+pull the dev repository branch
 
-    git pull dev master
+    git pull dev release
 
 fix merge conflicts
 
