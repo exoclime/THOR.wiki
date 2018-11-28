@@ -6,17 +6,26 @@ Prepare all the files in the way it should look on the release.
 
 ## Push it to the public THOR repository
 Make a clone of the original repository (release version)
+
     git clone git@github.com:exoclime/THOR.git  
+
 add the dev repository as another remote
+
     git remote add dev git@github.com:exoclime/THOR-dev.git
+
 pull the dev repository
+
     git pull dev master
+
 fix merge conflicts
+
 push to THOR repository
+
     git push
 
-TBD: 
 
+TBD: 
+tagging
 
 
 Viola!
