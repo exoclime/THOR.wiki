@@ -12,10 +12,42 @@ Description of files and folders
 # Sources:
 `src/`
 - `esp.cu`: program entry point, main function. Does initial setup, runs the main loop calling dynamical core (*THOR*), physics (*profx*) and data output.
-`src/thor/`
-- `thor_driver.cu`: dynamical core
 
 `src/thor/`
-- `thor_driver.cu`: dynamical core
-- `phy_modules_device.cu`: physics modules 
+- `thor_driver.cu`: ESP dynamical core steps function
+- `phy_modules_device.cu`: physics modules helper 
 - `reduction_add.cu`: function to apply reduction sum on arrays on device.
+
+`src/profx/`
+- `profx_driver.cu`: ESP physics step computation function
+- `profx_conservation.cu`: ESP conservation computation function
+
+`src/headers`: header files
+`src/headers/dyn/`: dynamical core headers and header only kernels
+`src/headers/phy/`: physics computation headers and header only kernels
+
+`src/outputs/`  
+- `esp_output.cu`: ESP output of state to disk function
+- `storage.cpp`: helper class for storage to HDF5 files
+
+`src/initial/`
+- `esp_initial.cu`: ESP memory setup and initial conditions functions
+- `simulation_setup.cu`: helper class holding simulation parameters
+
+`src/grid/`
+- `grid.cu`: Icogrid class, setup all grid parameters
+
+`src/utils/`
+- `iteration_timer.cpp`: loop timing helper class
+
+`src/files/`
+- `directories.cpp`: directories manipulation helper class
+- `log_writer.cpp`: logging helper classes
+
+`src/input/`
+- `cmdargs.cpp`: command line argument setup and parser class
+- `config_file.cpp`: config file parser class
+
+
+
+
