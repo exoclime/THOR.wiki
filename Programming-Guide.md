@@ -11,22 +11,22 @@ The code uses a main loop, updating the state variables, going through these ste
 
 ### Code structure
 * Main function in `esp.cu`. Contains the argument reading, the setup, the initial condition calls and the main loop.
-* grid: class to build hexagonal grid structure and operators on it. At startup, fills all the data arrays needed forcomputation on the grid.
+* grid: class to build hexagonal grid structure and operators on it. At startup, fills all the data arrays needed for computation on the grid.
 * ESP, main class holding the state variables and the update function for the dynamical core and the physics. 
- - `src/initial/esp_initial.cu`: memory allocation and initial conditions loading and calculation.
- - `src/output/esp_output.cu`: file output functions to store the simulation state.
- - `src/thor/`: dynamical core step execution (`thor_driver.cu`) and kernel functions,
- - `src/headers/dyn/`: dynamical core headers and header only kernels
- - `src/profx/profx_driver.cu`: physics step execution. 
- - `src/headers/phy/`: physics headers and header only kernels.
+  - `src/initial/esp_initial.cu`: memory allocation and initial conditions loading and calculation.
+  - `src/output/esp_output.cu`: file output functions to store the simulation state.
+  - `src/thor/`: dynamical core step execution (`thor_driver.cu`) and kernel functions,
+  - `src/headers/dyn/`: dynamical core headers and header only kernels
+  - `src/profx/profx_driver.cu`: physics step execution. 
+  - `src/headers/phy/`: physics headers and header only kernels.
 * physics modules: 
- - `src/physics/` example physics modules, can be replace by user's own physics modules in their own folder outside of the dynamical core git tree.
+  - `src/physics/` example physics modules, can be replace by user's own physics modules in their own folder outside of the dynamical core git tree.
 * auxiliary classes
- - `src/input`: helpers for config file parsing and command arguments reading.
- - `src/utils/`: utilities, iteration timer helper class.
- - `src/files`: helpers for directories and logging.
- - `src/devel/`: helper for debugging and checking data consistency after changes.
- - `src/test/`: test programs for helper classes, code experiments. 
+  - `src/input/`: helpers for config file parsing and command arguments reading.
+  - `src/utils/`: utilities, iteration timer helper class.
+  - `src/files/`: helpers for directories and logging.
+  - `src/devel/`: helper for debugging and checking data consistency after changes.
+  - `src/test/`: test programs for helper classes, code experiments. 
  
 ## style
 * code and headers: Each class should usually be in one header `*.h` and one code file `*.cpp`. Other than for test executables and main().
@@ -233,6 +233,23 @@ To work on vector values, CUDA provides some basic N-dimensional data types. THO
 Usage examples in `src/grid/grid.cu`.
 
 Some versions of CUDA provide their own version of these operators, but not available on all platforms tested.
+
+### Halo addressing
+To load the data for each kernel execution on a rhomboid needing horizontal data and neighbours, we need to load the data for the grid points in the rhombiod and the data for the nearest neighbours in the neighbouring rhomboid. The indexing to get the neighbours is not linear, so there is a helper function to get the needed data for each kernel in `kernel_halo_helpers.h`. See usage in `thor_adv_cor.h`. For each kernel index, it returns the index of the point to load and if needed, the index of the halo point to load.
+
+### Logging
+#### Output logging
+To do logging to the console and to a log file storing the output, there is a helper function in `log_writer.h`. The function wraps `printf` to log to a file also and is used like `printf`. Call it with:
+```
+log::printf(format, parameters);
+```
+#### Data logging
+Data logging is done to some text files at each timestep, with functions in
+`log_writer.h`. It stores one line per step.
+- `esp_diagnostics_<planetname>.txt`: diagnostics file, timing of the simulation, memory used
+- `esp_global_<planetname>.txt`: global conservation values
+- `esp_log_<planetname>.log`: simulation console output log
+- `esp_write_log_<planetname>.txt`: log of valid files written. Appends the name of HDF5 datafiles that have been written to disk, to check the validity of files and where to restart from in batch modes. This helps to know what files comes from what run when re-running the simulation and overwriting output.
 
 ## physical modules
 New physical behaviour can be implemented outside of the main dynamical core and plugged in as modules.
