@@ -17,18 +17,21 @@ pull the dev repository branch
 
     git pull dev release
 
-fix merge conflicts
+fix merge conflicts.
+
+Add the tag we want
+
+    git tag -a v2.0.0-rc1 -m "THOR 2.0.0-rc1"  
 
 push to THOR repository
 
     git push
 
+Push the tags
 
-TBD: 
-tagging
-push the tags
-document the release (release notes)
+    git push v2.0.0-rc1
 
+Go to the release repository, release tag, and make a new release based on that tag.
 
 Viola!
 
