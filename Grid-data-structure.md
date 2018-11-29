@@ -15,7 +15,7 @@ Top circle
 
 # Subdivision
 Then the each face is subdivided in triangles a specified number of times. Between 4 and 7, depending on the subdivision level `glevel`. 
-[[https://github.com/exoclime/THOR-dev.wiki/blob/master/images/mesh_refinement.png]]
+[[images/mesh_refinement.png]]
 
 * `glevel = 4`, 4 subdivisions, 16x16 vertices per 2 triangular faces. 2562 vertices in rhomboid.
 * `glevel = 5`, 5 subdivisions,  vertices per 2 triangular faces. 2562 vertices in rhomboid.
