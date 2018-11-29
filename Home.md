@@ -1,1 +1,1 @@
-Welcome to the THOR-dev wiki!
+Welcome to the THOR-dev wiki, your home away from home!
