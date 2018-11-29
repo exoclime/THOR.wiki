@@ -1,7 +1,7 @@
-[Home](Home.md)
+[Home](Home)
 
-[Programming](programming/guide.md)
-*[Grid](programming/grid-data-structure.md)
-*[Files](programming/Files.md)
+[Programming](guide)
+*[Grid](Grid-data-structure)
+*[Files](Files)
 
-[FAQ](FAQ.md)
+[FAQ](FAQ)
