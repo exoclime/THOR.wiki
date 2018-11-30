@@ -23,7 +23,7 @@ Add the tag we want
 
     git tag -a v2.0.0-rc1 -m "THOR 2.0.0-rc1"  
 
-push to THOR repository
+push to THOR repository (you will need the keys to castle to do this)
 
     git push
 
