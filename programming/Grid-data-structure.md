@@ -3,15 +3,15 @@ The THOR grid is a icosahedral grid, with each face of the icosahedron subdivide
 
 # Icosahedron vertices
 Indices of the icosahedron. Those will be the vertices with pentagon pentagon neighbours (only 5 neighbours instead of 6) and are the primary indices before starting subdivision.
-[[https://github.com/exoclime/THOR-dev/blob/master/tools/rhomb_3d.png]]
+[[images/rhomb_3d.png]]
 
 To build a icosahedron, take two poles on top and bottom, the 10 vertices in between lie on two circles on a pentagon, with opposite orientation. 
 
 Bottom circle
-[[https://github.com/exoclime/THOR-dev/blob/master/tools/rhomb_circle_bottom.png]]
+[[images/rhomb_circle_bottom.png]]
 
 Top circle
-[[https://github.com/exoclime/THOR-dev/blob/master/tools/rhomb_circle_top.png]]
+[[images/rhomb_circle_top.png]]
 
 # Subdivision
 Then the each face is subdivided in triangles a specified number of times. Between 4 and 7, depending on the subdivision level `glevel`. 
