@@ -14,4 +14,4 @@ $f(x) = \frac{1}{x}$
 
 #+END_LaTeX
 
- \alpha \beta \phi \LaTeX{}  $\varphi$
+ \alpha \beta \phi \LaTeX{}  \varphi
