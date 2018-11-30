@@ -15,7 +15,7 @@ add the dev repository as another remote
 
 pull the dev repository branch
 
-    git pull dev release
+    git pull dev master
 
 fix merge conflicts.
 
