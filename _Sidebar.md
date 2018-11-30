@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Programming](guide)
+[Programming](Programming guide)
 * [Coding Conventions](Coding-conventions)
 * [Debugging Tools](Debugging-tools)
 * [Programming Helpers](Programming-helpers)
@@ -8,6 +8,6 @@
 * [Physics Modules](Physics-modules)
 * [Files](Files)
 
-[Python plotting](Python plotting)
+[Python plotting](Python-plotting)
 
 [FAQ](FAQ)
