@@ -33,7 +33,7 @@ Push to THOR repository (you will need the keys to castle to do this)
 
 Push the tags
 
-    git push v2.0.0-rc1
+    git push publicrepo v2.0.0-rc1
 
 Go to the release repository, release tag, and make a new release based on that tag.
 
