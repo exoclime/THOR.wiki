@@ -13,3 +13,5 @@ $$ f(x) = \frac{1}{x} $$
   This is \emph{emphasized} and $y=x^2$ is an equation.
 
 #+END_LaTeX
+
+ \alpha \beta \phi \LaTeX{}  $\varphi$
