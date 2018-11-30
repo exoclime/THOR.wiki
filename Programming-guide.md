@@ -37,12 +37,3 @@ $ make release -j8 COMP=clang++-6
 
 It also dumps a compilation database (in `compilation_commands.json`), which is usable by the clang tools (like clang-tidy) to do syntax analysis, modernising and run sanitizers on the code. It can also be used by some editors to know how the files are compiled and help for navigation through code and code completion (ycmd for vim, irony-mode and rtags for emacs, ide-clangd for Atom).
 
-## Mesh structure and indexing
-
-
-
-## config file
-### structure
-### keys
-
-## Running 
