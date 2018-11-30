@@ -8,4 +8,6 @@
 * [Physics Modules](Physics-modules)
 * [Files](Files)
 
+[Python plotting](Python plotting)
+
 [FAQ](FAQ)
