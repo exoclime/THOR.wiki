@@ -3,7 +3,7 @@ is a test
 ** In org mode
 It gives you sticky hands...
 
-$$ f(x) = \frac{1}{x} $$
+f(x) = \frac{1}{x}
 
 
 #+BEGIN_LaTeX
