@@ -23,9 +23,13 @@ Add the tag we want
 
     git tag -a v2.0.0-rc1 -m "THOR 2.0.0-rc1"  
 
-push to THOR repository (you will need the keys to castle to do this)
+Set up a remote that includes the exoclime user name
 
-    git push
+    git remote add publicrepo https://exoclime@github.com/exoclime/THOR.git
+
+Push to THOR repository (you will need the keys to castle to do this)
+
+    git push publicrepo master
 
 Push the tags
 
