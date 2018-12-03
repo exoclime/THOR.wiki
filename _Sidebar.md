@@ -4,6 +4,8 @@
 
 [Installing and compiling (detailed instructions)](Installing-and-compiling)
 
+[Running THOR](Running-THOR)
+
 [Programming](Programming-guide)
 * [Coding Conventions](Coding-conventions)
 * [Debugging Tools](Debugging-tools)
