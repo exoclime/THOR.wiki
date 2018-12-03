@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Changes since v1.0](Changes-since-v1.0)
+
 [Programming](Programming-guide)
 * [Coding Conventions](Coding-conventions)
 * [Debugging Tools](Debugging-tools)
