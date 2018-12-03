@@ -2,6 +2,8 @@
 
 [Changes since v1.0](Changes-since-v1.0)
 
+[Installing and compiling (detailed instructions)](Installing-and-compiling)
+
 [Programming](Programming-guide)
 * [Coding Conventions](Coding-conventions)
 * [Debugging Tools](Debugging-tools)
