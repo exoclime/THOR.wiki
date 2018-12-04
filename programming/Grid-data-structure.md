@@ -33,7 +33,7 @@ The indexing scheme THOR uses is ordered, from slowest changing index to fastest
 * point index in tile j, i (0 to number of point per tile side)
 
 [[/images/grid_layout.png]]
-grid layout for glevel = 6. tiles are colored with rainbow colors. Inside tiles, points are colored with increasing saturation to show order of indexing. 
+grid layout for glevel = 6. tiles are colored with rainbow colors. Inside tiles, points are colored with increasing saturation along one axis and increasing value along another. We can see that inside one big rhomboïd face of the original icosahedron, all the tiles have the same orientation and it's easy to find indices of neighbour tiles. At interfaces between rhomboïds, the orientation of the indexing axis change between tiles from upper or lower rhomboid and is flipped between edges that go to the same pole (as it's a mapping of a sphere, where sides are folded against each other).
 
 [[/images/mesh_rhombi.png]]
 The mesh can be unfolded and seen as a tiling of squares.
