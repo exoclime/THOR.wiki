@@ -13,7 +13,6 @@ Bottom circle
 Top circle
 [[/images/rhomb_circle_top.png]]
 
-[[/images/u_ver_i10_l50.png]]
 # Subdivision
 From the initial icosahedron, each face is subdivided in triangles a specified number of times. Between 4 and 7, depending on the subdivision level `glevel`. 
 [[/images/mesh_refinement.png]]
