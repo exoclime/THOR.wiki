@@ -74,6 +74,7 @@ Current horizontal plot types are
  RVlev                          time-averaged relative vorticity along a pressure surface
  tracer                         time-averaged molecular abundances along a pressure surface
 ```
+[[/images/temperature-uv_lev100.000mbar_i50_l50.png]]
 
 Current profile plot types are
 
@@ -81,3 +82,5 @@ Current profile plot types are
   TP                            temperature-pressure profiles drawn from all over the grid
   wprof                         vertical wind vs pressure averaged over 4 quadrants (useful for synchronous rotation)   
 ```
+
+[[/images/TPprofile_i50_l50.png]]
