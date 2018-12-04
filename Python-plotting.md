@@ -60,7 +60,9 @@ Current vertical plot types are
  PVver                          time- and zonally-averaged  potential vorticity
  stream                         time- and zonally-averaged mass streaming function
 ```
-An example of time- and zonally-averaged, vertical plot is here, for the deep hot jupiter benchmark: 
+An example of time- and zonally-averaged vertical plots are below. These show the temperature and zonal wind for the deep hot jupiter benchmark: 
+[[/images/temperature_ver_i10_l50.png]]
+
 [[/images/u_ver_i10_l50.png]]
 
 Current horizontal plot types are
