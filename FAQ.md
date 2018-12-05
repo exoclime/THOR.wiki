@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 ## The simulation crashed, how do I find where it failed?
 - Look at the file numbers to find at what point it fails.
 - With some initial conditions, the integration can diverge or oscillate and amplify. Check the content of files, see if you have NaNs.
@@ -13,3 +13,8 @@
 ## I changed some code and now I get compile errors! How do I know what went wrong?
 - The *absolute first* thing to try is to `make clean`, then attempt to recompile. The Makefile only recompiles code components that have been altered. Nine times out of ten, this works fine. Sometimes, however, the code you changed will clash in some way with compiled (and unchanged) code. The `make clean` command removes all the pre-compiled code so that you can start fresh.
 - When you compile with the `-j8` flag, the compilation is parallelized. This makes it hard to tell which step or section of code is killing the make process. Try removing the flag so that compilation is done serially. 
+
+# I found a bug! What do I do?
+Check that it's a bug, and not the simulation getting unstable and in an unphysical state. 
+If it's a bug in the engine, try to find a way to reproduce it and report it in the issue tracker on github. 
+For some info on how to report, have a look at our [bug reporting](Bug-reporting) page.
