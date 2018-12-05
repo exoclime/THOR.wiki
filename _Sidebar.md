@@ -7,6 +7,7 @@
 [Running THOR](Running-THOR)
 
 [Programming](Programming-guide)
+* [Git survival guide](Git-Survival-guide)
 * [Coding Conventions](Coding-conventions)
 * [Debugging Tools](Debugging-tools)
 * [Programming Helpers](Programming-helpers)
