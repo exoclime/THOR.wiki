@@ -14,6 +14,7 @@
 * [Grid](Grid-data-structure)
 * [Physics Modules](Physics-modules)
 * [Files](Files)
+* [Bug reporting](Bug-reporting)
 
 [Python plotting](Python-plotting)
 
