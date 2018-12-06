@@ -19,7 +19,7 @@
 - The CUDA compiler `nvcc` invokes `gcc` or `g++`, but different versions of this compiler have limited compatibility with gcc/g++. Here are limitations we have encountered:
 - CUDA 9.x requires gcc/g++ version < 7
 - CUDA 8.x requires gcc/g++ verions < 6
-- The make file is set up to raise an error in the case of the above conflicts. If you have a compatible version of g++ but the default on your system is a newer version, you can add specify the g++ version when you build THOR, for example: 
+- The make file is set up to raise an error in the case of the above conflicts. If you have a compatible version of g++ but the default on your system is a newer version, you can specify the g++ version when you build THOR, for example: 
 ```
 make -j8 release ccbin='-ccbin=g++-6'
 ```
