@@ -23,7 +23,7 @@
 ```
 make -j8 release ccbin='-ccbin=g++-6'
 ```
-- There are a few things to check if you are having conflicts: run `nvidia-smi` on the command line and verify that the driver versions are consistent next to `NVIDIA-SMI` and `Driver Version`; check the version of CUDA `nvcc --version`; check whether you have different versions of the CUDA-toolkit installed (usually in /usr/local/). 
+- There are a few things to check if you are having conflicts: run `nvidia-smi` on the command line and verify that the driver versions are consistent next to `NVIDIA-SMI` and `Driver Version`; check the version of CUDA with `nvcc --version`; check whether you have different versions of the CUDA-toolkit installed (usually in /usr/local/). 
 - In our experience, having multiple versions of CUDA-toolkit or nvidia-driver installed leads to a Gordian knot of conflicts that are virtually impossible to resolve manually. Best practice is to purge your system of nvidia and CUDA related files, and reinstall a single version. 
 
 # I found a bug! What do I do?
