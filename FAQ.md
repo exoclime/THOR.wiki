@@ -17,7 +17,9 @@
 # What do I do if there compatibility issues with CUDA and gcc/g++?
 - Note: we are currently attempting to develop a knowledge base of CUDA and gcc compatibility. Please inform us or open issue when you encounter them, as there are numerous versions of CUDA toolkit and gcc/g++.
 - The CUDA compiler `nvcc` invokes `gcc` or `g++`, but different versions of this compiler have limited compatibility with gcc/g++. Here are limitations we have encountered:
-          - CUDA 9.1 requires gcc/g++ version < 7
+- CUDA 9.x requires gcc/g++ version < 7
+- CUDA 8.x requires gcc/g++ verions < 6
+
 
 # I found a bug! What do I do?
 Check that it's a bug, and not the simulation getting unstable and in an unphysical state. 
