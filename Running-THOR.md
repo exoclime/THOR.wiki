@@ -54,7 +54,7 @@ Continues a simulation from an output file. Like `--initial`, but continues at t
 
 * -b / --batch
 Run in batch mode in output directory. It checks output directory for result files:
- - if none exist, start a simulation from scratch.
+    - if none exist, start a simulation from scratch.
  - if some exist, look for last valid written file, and continue from that point.
 Useful to run simulation on a cluster with a time limit. When the application gets the INT or TERM signal, it writes down the last simulation step to disk.
 Launching the simulation from a batch script with `-b` in the same folder starts the simulation or continues from the last save point point.
