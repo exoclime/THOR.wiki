@@ -55,10 +55,10 @@ Continues a simulation from an output file. Like `--initial`, but continues at t
 * -b / --batch
 Run in batch mode in output directory. It checks output directory for result files:
     - if none exist, start a simulation from scratch.
- - if some exist, look for last valid written file, and continue from that point.
+    - if some exist, look for last valid written file, and continue from that point.
 Useful to run simulation on a cluster with a time limit. When the application gets the INT or TERM signal, it writes down the last simulation step to disk.
 Launching the simulation from a batch script with `-b` in the same folder starts the simulation or continues from the last save point point.
- - the batch feature can be used to restart a simulation from an arbitrary point as well, but this should be done with caution: to accomplish this, manually edit the `esp_write_log_*.txt` file, removing all lines after the desired restart point. Then when rerunning Thor with the `-b` flag, the simulation will begin from the desired point rather than the last save file. Note that this will blindly overwrite the duplicate output files, so be sure to make a copy of them (or, preferably, the entire directory) if the previous output is needed.
+    - the batch feature can be used to restart a simulation from an arbitrary point as well, but this should be done with caution: to accomplish this, manually edit the `esp_write_log_*.txt` file, removing all lines after the desired restart point. Then when rerunning Thor with the `-b` flag, the simulation will begin from the desired point rather than the last save file. Note that this will blindly overwrite the duplicate output files, so be sure to make a copy of them (or, preferably, the entire directory) if the previous output is needed.
 
 * exclusive options:
 `--initial` and `--continue` are mutually exclusive.
