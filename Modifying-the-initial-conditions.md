@@ -17,5 +17,5 @@ Along with `thor_ic_gen.py`, there is also an example script, `tools/gen_init_ex
 
 It is up to the user to calculate the desired thermodynamic initial state and output this as a text file (containing 'Height', 'Pressure', and 'Rho'). 
 
-The basic ideas here could certainly be extended to allow initial conditions with horizontal structure, including, for example, an initial wind profile. This is an item on this author's to do list, but in the meantime, feel free to try experimenting yourself... perhaps this author will get to it once he gets a paper or two submitted.
+This relieves the constraint of having an isothermal initial state. The basic ideas here could certainly be extended to allow initial conditions with horizontal structure, including, for example, an initial wind profile. This is an item on this author's to do list, but in the meantime, feel free to try experimenting yourself... perhaps this author will get to it once he gets a paper or two submitted.
  
