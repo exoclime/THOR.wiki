@@ -82,8 +82,8 @@ Exact comparison is useful for bitwise comparison, but if algorithms are changed
 
 #### tracing
 The debug tools can help for debugging and tracing, by running checks and printing out results at each check points. The checks can be enabled in `debug.h` with  `BENCHMARKING` and the check flags.
-* `BENCH_NAN_CHECK`: runs nan checks on the list of input arrays and prints out arrays that contain NaNs. 
-    - new to v2.1: when nans are detected, the code now outputs text files in the output directory in a subdirectory `crash`. These text files contain the grid indices of the detected nans for each array (some files may be empty, as typically only one array contains nans)
+* `BENCH_NAN_CHECK`: runs NaN checks on the list of input arrays and prints out arrays that contain NaNs. 
+    - new to v2.1: when NaNs are detected, the code now outputs text files in the output directory in a subdirectory `crash`. These text files contain the grid indices and locations of the detected NaNs for each array (note that some files may be empty, as typically only one array contains NaNs)
 * `BENCH_CHECK_LAST_CUDA_ERROR`: checks for cuda error codes and prints them out with the name of the 
 
 You can add more checks by adding flags in `src/headers/debug.h` and the code in `src/devel/binary_test.cpp` in the function `binary_test::check_data()` with an appropriate `#ifdef` clause. 
