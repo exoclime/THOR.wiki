@@ -16,4 +16,6 @@ Along with `thor_ic_gen.py`, there is also an example script, `tools/gen_init_ex
 * now, the user has an h5 containing the desired thermodynamic state that can be used by setting `rest = false` and `initial = <name of the h5 file>` in original config file
 
 It is up to the user to calculate the desired thermodynamic initial state and output this as a text file (containing 'Height', 'Pressure', and 'Rho'). 
+
+The basic ideas here could certainly be extended to allow initial conditions with horizontal structure, including, for example, an initial wind profile. This is an item on this author's to do list, but in the meantime, feel free to try experimenting yourself... perhaps this author will get to it once he gets a paper or two submitted.
  
