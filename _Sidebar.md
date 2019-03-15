@@ -5,7 +5,7 @@
 [Installing and compiling (detailed instructions)](Installing-and-compiling)
 
 [Running THOR](Running-THOR)
-* [Modifying initial conditions](Modifying-initial-conditions)
+* [Modifying initial conditions](Modifying-the-initial-conditions)
 
 [Programming](Programming-guide)
 * [Git survival guide](Git-Survival-guide)
