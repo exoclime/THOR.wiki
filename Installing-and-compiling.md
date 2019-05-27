@@ -1,6 +1,6 @@
 ### BUILD & RUN THOR (detailed instructions)
 
-Main instructions to compile and run *THOR*. This version uses only a __single__ __GPU__.
+Main instructions to compile and run *THOR*. This version uses only a __single__ __GPU__. Users of Anaconda Python distributions should take note of the warning at the bottom of this page.
 
 ### Install
 Tested on 
