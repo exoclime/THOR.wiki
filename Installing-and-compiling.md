@@ -38,9 +38,9 @@ Note that you may have to manually add the paths to the nvidia compiler and libr
 
 3- Install HDF5, from your package manager if possible or by hand ([see below](#hdf5fromsource))
 ```sh
-   $ sudo apt-get install libhdf5-dev libhdf5-100  libhdf5-serial-dev libhdf5-cpp-100
+   $ sudo apt-get install libhdf5-dev libhdf5-10x  libhdf5-serial-dev libhdf5-cpp-10x
 ```
-For the python plotting scripts, you will need h5py. You can install it with your OS package manager or pip:
+Replace the '10x' above with whatever version of HDF5 that is available for your version of Linux. For Ubuntu 18.04, this was '100' (1.10.0), but for Ubuntu 19.04, this was '103' (1.10.3). For the python plotting scripts, you will need h5py. You can install it with your OS package manager or pip:
 
 ```sh
    $ pip3 install h5py
