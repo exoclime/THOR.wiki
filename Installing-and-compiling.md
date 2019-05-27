@@ -187,7 +187,7 @@ For more verbosity to debug makefile by showing commands:
 
 ### Note to Anaconda (Python) users! 
 
-There is a potential conflict between THOR and the popular Python distribution, Anaconda. Above, we have suggested several ways of installing the HDF5 libraries that are used by THOR for saving model output. When THOR is compiled, the make file auto-detects the location of the necessary HDF5 files. Unfortunately, Anaconda seems to install some HDF5 components of its own, and if the Anaconda environment is loaded at time of compile, the compiler will tend to find the Anaconda versions. Also, unfortunately, it does not seem to install all the necessary components for THOR, so when the user attempts to run the model (it usually compiles just fine), they will see an error message like this: 
+There is a potential conflict between THOR and the popular Python distribution, Anaconda. Above, we have suggested several ways of installing the HDF5 libraries that are used by THOR for saving model output. When THOR is compiled, the make file auto-detects the location of the necessary HDF5 files. Unfortunately, Anaconda seems to install some HDF5 components of its own, and if the Anaconda environment is loaded at time of compile, the compiler will tend to find the Anaconda versions. Also, unfortunately, it does not seem to install all the necessary components for THOR, so when the user attempts to run the model (annoyingly, it usually compiles just fine), they will see an error message like this: 
 
 ```sh
 bin/esp: error while loading shared libraries: libhdf5.so.103: cannot open shared object file: No such file or directory
