@@ -1,1 +1,0 @@
-[Tutorial](tutorial/usingthor.pdf "Tutorial PDF")
