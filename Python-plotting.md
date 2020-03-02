@@ -1,5 +1,7 @@
 ## Python plotting with mjolnir.py
 
+**Current dependencies: numpy, matplotlib, scipy, h5py, pycuda, pyshtools (version < 4.5)**
+
 The mjolnir (`THOR/mjolnir/`) plotting scripts are written for Python 3 (compatibility with Python 2 still needs to be tested). Most dependencies are pretty standard for science: `numpy`, `matplotlib`, and `scipy`. Additionally, you'll need to install `h5py`:
 
 ```
