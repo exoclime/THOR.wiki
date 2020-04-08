@@ -17,6 +17,9 @@
 * [Files](Files)
 * [Bug reporting](Bug-reporting)
 
-[Python plotting](Python-plotting)
+[Plotting]
+* [Python plotting](Python-plotting)
+* [Jupyter Notebook Report](Jupyter-notebook-report)
+
 
 [FAQ](FAQ)
