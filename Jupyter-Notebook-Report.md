@@ -16,11 +16,13 @@ $ sudo apt-get install ffmpeg
 
 # Usage
 ## Open the notebook
-This badboy lives at "THOR/mjolnir/mjolnyr.ipynb". Head to "THOR/mjolnir" and open it in your browser with:
+This badboy lives at "THOR/mjolnir/mjolnyr.ipynb". In order to access videos in the notebook, you'll have to initialize the jupyter in a directory upstream from both mjolnir and the path to video output (output_path, below). Find such a directory and start the jupyter server with:
 
 `
-$ jupyter notebook mjolnyr.ipynb
+$ jupyter notebook
 `
+
+This should open in a browser, where you can then navigate to "mjolnir/mjolnyr.ipynb".
 
 ## Configuration
 The first code block of the notebook contains all the variables on how to run, that can be set in the notebook when running it or from the automatic report creation script:
