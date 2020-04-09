@@ -8,6 +8,12 @@ These are the packages required to run the script. called with pip3, they pull i
 $ pip3 install --user jupyter_contrib_nbextensions nbformat matplotlib h5py imageio nbparameterise scipy pyshtools pycuda imageio-ffmpeg
 `
 
+`ffmpeg` program is also necessary to create the videos. That can be installed through your package manager, probably with something similar to this on Ubuntu and Debian:
+
+```
+$ sudo apt-get install ffmpeg
+```
+
 # Usage
 ## Open the notebook
 This badboy lives at "THOR/mjolnir/mjolnyr.ipynb". Head to "THOR/mjolnir" and open it in your browser with:
