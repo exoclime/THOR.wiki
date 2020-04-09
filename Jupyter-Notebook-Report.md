@@ -11,6 +11,7 @@ $ pip3 install --user jupyter_contrib_nbextensions nbformat matplotlib h5py imag
 # Usage
 ## Open the notebook
 This badboy lives at "THOR/mjolnir/mjolnyr.ipynb". Head to "THOR/mjolnir" and open it in your browser with:
+
 `
 $ jupyter notebook mjolnyr.ipynb
 `
