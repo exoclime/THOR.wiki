@@ -16,7 +16,7 @@ $ sudo apt-get install ffmpeg
 
 # Usage
 ## Open the notebook
-This badboy lives at "THOR/mjolnir/mjolnyr.ipynb". In order to access videos in the notebook, you'll have to initialize the jupyter in a directory upstream from both mjolnir and the path to video output (`output_path`, below). Find such a directory and start the jupyter server with:
+This badboy lives at "THOR/mjolnir/mjolnyr.ipynb". In order to access videos in the notebook, you'll have to initialize the jupyter in a directory upstream from both mjolnir and the path to video output (`output_path`, under "Configuration" below). Find such a directory and start the jupyter server with:
 
 `
 $ jupyter notebook
