@@ -9,6 +9,12 @@ $ pip3 install --user jupyter_contrib_nbextensions nbformat matplotlib h5py imag
 `
 
 # Usage
+## Open the notebook
+This badboy lives at "THOR/mjolnir/mjolnyr.ipynb". Head to "THOR/mjolnir" and open it in your browser with:
+`
+$ jupyter notebook mjolnyr.ipynb
+`
+
 ## Configuration
 The first code block of the notebook contains all the variables on how to run, that can be set in the notebook when running it or from the automatic report creation script:
 
