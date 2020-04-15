@@ -29,3 +29,14 @@ When running `regrid` or `mjolnir`, these functions will autogenerate any `pgrid
 The `regrid` process then emits two output files for every output time. One will be a latitude-longitude-height grid inside `<simulation_folder>/`, with a naming convention like `regrid_height_<planet>_<index>.h5`. The other will be contained in `<simulation_folder>/<pgrid_file>/' with a name like `regrid_<planet>_<index>.h5`. This means that you can have many different regrids in separate folders, all using a different pressure grid. 
 
 In running `mjolnir` to produce plots, with `-vc pressure` (default) and `-pgrid auto` (default), the code will look for a pgrid file and folder that matching the default behavior described above (with `x` = `<initial_file_index>`, `y` = `<last_file_index>`, and `z` = 1). If it does not exist, it runs `pgrid` and `regrid` to generate those files. As with `regrid`, one can also set `-pgrid` to a specific file, if that file and its corresponding folder with regridded data exist.
+
+### A little more about how it works
+For mapping the height grid onto a pressure grid, we use simple linear interpolation/extrapolation (see above). If the pressure does not decrease monotonically with height, the code will raise an error.
+
+Mapping the icosahedral grid onto a latitude-longitude grid is somewhat more complicated. To do this, we utilize the Möller-Trumbore algorithm. The basic idea is to calculate the intersection of a ray (represented by the destination latitude-longitude point) and a triangle (the three nearest points of the icosahedral grid). The position of the ray can is written as a function of the locations of the three vertices of the triangle and three weights. We can then construct a matrix of these weights, which then operates on a matrix of the field values on the icosahedral grid to produce a matrix of the field values on the desired latitute-longitude grid. 
+
+The horizontal resolution of the destination grid is taken to be approximately the same as the original grid. Specifically, it is given by 
+$$\theta$$
+
+PyCUDA is used to parallelize both the vertical and horizontal regridding as much as possible. 
+
