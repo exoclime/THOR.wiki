@@ -22,8 +22,10 @@ The `pgrid` function can be invoked by itself from the command line, similar to 
 ```
 pgrid -i <initial_file_index> -l <last_file_index> <simulation_folder> -stride <stride_from_x_to_y>
 ```
-(`-stride` defaults to 1).
+(`-stride` defaults to 1, so that every file from `<initial_file_index>` to `<last_file_index>` is included).
 
-When running `regrid` or `mjolnir`, these functions will autogenerate any `pgrid` files needed, if the `-pgrid` option is `auto` (which is also the default value, if it is omitted). The `auto` behavior is to pass `<initial_file_index>` and `<last_file_index>` from `regrid` or `mjolnir` to `pgrid`, with the stride set to 1.
+When running `regrid` or `mjolnir`, these functions will autogenerate any `pgrid` files needed, if the `-pgrid` option is `auto` (which is also the default value, if it is omitted). The `auto` behavior is to pass `<initial_file_index>` and `<last_file_index>` from `regrid` or `mjolnir` to `pgrid`, with the stride set to 1. One can also specify an *existing* filename for the `-pgrid` option, if a specific vertical grid is desired.
 
+The `regrid` process then emits two output files for every output time. One will be a latitude-longitude-height grid inside `<simulation_folder>/`, with a naming convention like `regrid_height_<planet>_<index>.h5`. The other will be contained in `<simulation_folder>/<pgrid_file>/' with a name like `regrid_<planet>_<index>.h5`. This means that you can have many different regrids in separate folders, all using a different pressure grid. 
 
+In running `mjolnir` to produce plots, with `-vc pressure` (default) and `-pgrid auto` (default), the code will look for a pgrid file and folder that matching the default behavior described above (with `x` = `<initial_file_index>`, `y` = `<last_file_index>`, and `z` = 1). If it does not exist, it runs `pgrid` and `regrid` to generate those files. As with `regrid`, one can also set `-pgrid` to a specific file, if that file and its corresponding folder with regridded data exist.
