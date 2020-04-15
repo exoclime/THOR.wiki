@@ -35,9 +35,9 @@ For mapping the height grid onto a pressure grid, we use simple linear interpola
 
 Mapping the icosahedral grid onto a latitude-longitude grid is somewhat more complicated. To do this, we utilize the Möller-Trumbore algorithm. The basic idea is to calculate the intersection of a ray (represented by the destination latitude-longitude point) and a triangle (the three nearest points of the icosahedral grid). The position of the ray can is written as a function of the locations of the three vertices of the triangle and three weights. We can then construct a matrix of these weights, which then operates on a matrix of the field values on the icosahedral grid to produce a matrix of the field values on the desired latitute-longitude grid. 
 
-The horizontal resolution of the destination grid is taken to be approximately the same as the original grid. Specifically, it is given by 
+The horizontal resolution of the destination grid is taken to be approximately the same as the original grid. Specifically, the angular size of grid boxes is given (in degrees) by:
 
-<img src="https://render.githubusercontent.com/render/math?math=\theta = \frac{4^{\circ}}{2^{g_{\text{level}}-4}}">
+     <img src="https://render.githubusercontent.com/render/math?math=\theta = \frac{4^{\circ}}{2^{(g_{\text{level}}-4})}">
 
 
 PyCUDA is used to parallelize both the vertical and horizontal regridding as much as possible. 
