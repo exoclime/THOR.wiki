@@ -3,7 +3,7 @@
 ### Basics
 The mjolnir library/folder contains tools to transform from the icosahedral grid (not convenient for plotting) to a latitude-longitude grid (easy for plotting). The `regrid` command can be invoked on the command line, similar to invoking `mjolnir`:
 ```
-regrid -i <initial_file> -l <last_file> <simulation_folder>
+regrid -i <initial_file_index> -l <last_file_index> <simulation_folder>
 ```
 So, for example
 ```
@@ -11,7 +11,10 @@ regrid -i 10 -l 20 earth_hs
 ```
 will regrid the data in the folder `earth_hs` from file index `10` to `20`. 
 
-**The current regrid process requires PyCUDA and a GPU.**
+**The current regrid process requires PyCUDA and a GPU. There is some old code in the file `hamarr_suppl.py` that does the regridding using a CPU and various other techniques, but you are on your own if you decide to use it.**
 
 ### Vertical coordinate: pressure vs. height
-For some types of plots, it makes sense use pressure as the vertical coordinate. This requires doing some interpolation from altitude/height to pressure. Currently, we do this by simple linear interpolation (old versions of the mjolnir/regrid code used PCHIP interpolation, which is almost certainly overkill). 
+For some types of plots, it makes sense use pressure as the vertical coordinate. This requires doing some interpolation from altitude/height to pressure. Currently, we do this by simple linear interpolation (old versions of the mjolnir/regrid code used PCHIP interpolation, which is almost certainly overkill). The first tricky part of this is: how do you decide what the pressure coordinates should be, given that the pressure varies throughout the simulation? The other tricky part: if you are doing time-averages, the pressure grid across all points in time needs to be the same, unless you are doing further interpolation. 
+
+I've done my best to supply a flexible solution to these issues. There is a function in the mjolnir libraries that reads in the pressure data from a file or group of files, and averages the pressure in each altitude layer, then averages that in time (if more that one file is requested), to produce a `pgrid` text file containing a list of pressure that will then be used as the new vertical coordinate. The naming convention is `pgrid_x_y_z.txt`, where `x` is `<initial_file_index>`, `y` is `<last_file_index>`, and `z` is the stride between `x` and `y`.
+
