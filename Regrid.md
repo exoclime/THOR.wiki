@@ -35,6 +35,8 @@ For mapping the height grid onto a pressure grid, we use simple linear interpola
 
 Mapping the icosahedral grid onto a latitude-longitude grid is somewhat more complicated. To do this, we utilize the Möller-Trumbore algorithm. The basic idea is to calculate the intersection of a ray (represented by the destination latitude-longitude point) and a triangle (the three nearest points of the icosahedral grid). The position of the ray can is written as a function of the locations of the three vertices of the triangle and three weights. We can then construct a matrix of these weights, which then operates on a matrix of the field values on the icosahedral grid to produce a matrix of the field values on the desired latitute-longitude grid. 
 
+In using the Möller-Trumbore algorithm, we are treating each triangle (formed by three nearby points) as if it were flat (not part of a sphere), but the approximation is typically a good one. In any case, it produces results that are much smoother than a nearest neighbors interpolation and is free from the boundary issues one would have at the poles and across the 360 degree longitude line, if the rectilinear interpolation is used.
+
 The horizontal resolution of the destination grid is taken to be approximately the same as the original grid. Specifically, the angular size of grid boxes is given (in degrees) by:
 
 <img src="https://render.githubusercontent.com/render/math?math=\theta = \frac{4^{\circ}}{2^{(g_{\text{level}}-4)}}">
