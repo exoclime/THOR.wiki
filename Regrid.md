@@ -18,3 +18,12 @@ For some types of plots, it makes sense use pressure as the vertical coordinate.
 
 I've done my best to supply a flexible solution to these issues. There is a function in the mjolnir libraries that reads in the pressure data from a file or group of files, and averages the pressure in each altitude layer, then averages that in time (if more that one file is requested), to produce a `pgrid` text file containing a list of pressure that will then be used as the new vertical coordinate. The naming convention is `pgrid_x_y_z.txt`, where `x` is `<initial_file_index>`, `y` is `<last_file_index>`, and `z` is the stride between `x` and `y`.
 
+The `pgrid` function can be invoked by itself from the command line, similar to `regrid`:
+```
+pgrid -i <initial_file_index> -l <last_file_index> <simulation_folder> -stride <stride_from_x_to_y>
+```
+(`-stride` defaults to 1).
+
+When running `regrid` or `mjolnir`, these functions will autogenerate any `pgrid` files needed, if the `-pgrid` option is `auto` (which is also the default value, if it is omitted). The `auto` behavior is to pass `<initial_file_index>` and `<last_file_index>` from `regrid` or `mjolnir` to `pgrid`, with the stride set to 1.
+
+
