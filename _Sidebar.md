@@ -18,6 +18,7 @@
 * [Bug reporting](Bug-reporting)
 
 [Plotting]
+* [Regrid](Regrid)
 * [Python plotting](Python-plotting)
 * [Jupyter Notebook Report](Jupyter-notebook-report)
 
