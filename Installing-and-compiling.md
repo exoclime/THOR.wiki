@@ -83,7 +83,7 @@ SM:=30 # Streaming Multiprocessor version
 ```
 Or as argument on the command line. 
 
-Additionally, if you want to use the included physics modules (necessary for some of the cases in `ifile`), set
+Additionally, if you want to use the included physics modules (necessary for some of the cases in the `ifile` directory), set
 ```
 MODULES_SRC := src/physics/managers/multi/
 ```
