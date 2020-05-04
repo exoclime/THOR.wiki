@@ -88,3 +88,9 @@ The debug tools can help for debugging and tracing, by running checks and printi
 
 You can add more checks by adding flags in `src/headers/debug.h` and the code in `src/devel/binary_test.cpp` in the function `binary_test::check_data()` with an appropriate `#ifdef` clause. 
    The function gets some text for the iteration count and the name of the steps, and a vector of tables to work on. It computes the definitions of tables (with pointers and sizes) to work on at the top.
+
+### Profiling
+
+Profiling can be run with NVidia's NVProf tool. 
+
+Note that the profiling tool installation changed and you might run into some [access permission issues](https://developer.nvidia.com/nvidia-development-tools-solutions-ERR_NVGPUCTRPERM-permission-issue-performance-counters)
