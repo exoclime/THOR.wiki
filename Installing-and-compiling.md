@@ -81,7 +81,13 @@ Set your SM number in `Makefile.conf`
 ```
 SM:=30 # Streaming Multiprocessor version
 ```
-Or as argument on the command line.
+Or as argument on the command line. 
+
+Additionally, if you want to use the included physics modules (necessary for some of the cases in `ifile`), set
+```
+MODULES_SRC := src/physics/managers/multi/
+```
+If you develop your own physics modules (see below), you will couple them by modifying this line to point to the directory containing those modules.
 
 Compile, for release build (`-j8` uses 8 parallel threads, to speed up compilation):
 
