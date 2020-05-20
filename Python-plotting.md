@@ -16,6 +16,12 @@ $ conda install h5py
 
 `h5py` is simply a Python package that allows easy interaction with hdf5 files (THOR's standard output format).
 
+Before running `mjolnir.py` itself, it is necessary to run `pgrid.py` on the results folder like
+
+```
+$ ./pgrid -i 0 -l 10 awesome_results
+```
+
 `mjolnir.py` is set up as an executable for command line, but you'll need to add the path to your environment file. In bash, add the line
 
 ```
