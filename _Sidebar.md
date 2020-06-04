@@ -22,7 +22,7 @@
 * [Python plotting](Python-plotting)
 * [Jupyter Notebook Report](Jupyter-notebook-report)
 
-[Physiccs Modules]
-* [Álfröðull: THOR's HELIOS Two Streams Radiative Transfer Physics Module](%C3%81lfr%C3%B6%C3%B0ull:-THOR's-HELIOS-Two-Streams-Radiative-Transfer-Physics-Module)
+[Physics Modules]
+* [Álfröðull: THOR's HELIOS Two Streams Radiative Transfer Physics Module](%C3%81lfr%C3%B6%C3%B0ull\:-THOR's-HELIOS-Two-Streams-Radiative-Transfer-Physics-Module)
 
 [FAQ](FAQ)
