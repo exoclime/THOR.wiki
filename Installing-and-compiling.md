@@ -126,15 +126,19 @@ You can use your own physics modules by setting the path to the physics module i
 
 #### Alternative: Using CMake
 Thor also provides a CMake script to try to configure the SM and find the libraries for CUDA and HDF5 automatically.
+
+CMake generates a makefile with the configuration options given and looks by itself for the installed libraries. Then, you can compile the makefile. 
+
 Create a build directory and move into it:
 ```sh
    $ mkdir build
    $ cd build
 ```
-Generate the makefile (don't forget the two points at the end of the command)
+Generate the makefile (don't forget the two points at the end of the command, it tells cmake to look into the base folder for it's configuration file `CMakelist.txt`).
+This configures a built type, the relative path to the physics module from the root of THOR and the SM number:
 
 ```sh
-   $ cmake ..
+   $ cmake -DMODULES_SRC=src/physics/managers/multi/ -DCMAKE_BUILD_TYPE=Release -DSM=61 ..
 ```
 
 Compile:
@@ -144,7 +148,7 @@ Compile:
 
 To recompile, run the make command again, no need to rerun cmake as long as you don't add files or change the build process.
 
-* TRICKS *
+*TRICKS*
 
 To specify the SM architecture:
 ```sh
