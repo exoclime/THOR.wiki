@@ -26,6 +26,15 @@ make -j8 release ccbin='-ccbin=g++-6'
 - There are a few things to check if you are having conflicts: run `nvidia-smi` on the command line and verify that the driver versions are consistent next to `NVIDIA-SMI` and `Driver Version`; check the version of CUDA with `nvcc --version`; check whether you have different versions of the CUDA-toolkit installed (usually in /usr/local/). 
 - In our experience, having multiple versions of CUDA-toolkit or nvidia-driver installed leads to a Gordian knot of conflicts that are virtually impossible to resolve manually. Best practice is to purge your system of nvidia and CUDA related files, and reinstall a single version. 
 
+# Compilation fails with "undefined reference to `H5::H5...."
+- This indicates your HDF5 libraries aren't being correctly added to the path. 
+- Scroll up through the error messages, and verify that the libraries printed out in "h5libs=" are actually in the directories indicated by "h5libdir=" and "h5include=".  Then "make clean" and compile again.
+- If the correct folders refused to be auto-detected, you can hardcode the correct locations into "Makefile."  E.g., on a CentOS7 Linux box adding the following lines did the trick (your mileage may vary):
+```
+h5libdir := -L/usr/lib64
+h5include := -I/usr/include
+```
+
 # I found a bug! What do I do?
 Check that it's a bug, and not the simulation getting unstable and in an unphysical state. 
 If it's a bug in the engine, try to find a way to reproduce it and report it in the issue tracker on github. 
