@@ -125,7 +125,9 @@ If it fails, check the makefile variables output at the beginning of the compila
 You can use your own physics modules by setting the path to the physics module in the local makefile configuration file `Makefile.conf`, see [How to add your own physics modules](physics_modules.org).
 
 
-#### Using the 
+#### Using the Álfröðull (C++ rendering of the HELIOS wavelength dependent radiative transfer) model
+When the Alfrodull folder is empty, THOR will compile without the wavelength dependent RT module (based on HELIOS). A few extra steps are needed to fetch and activate this code. See [Álfröðull: THOR's HELIOS Two Streams Radiative Transfer Physics Module](https://github.com/exoclime/THOR/wiki/%C3%81lfr%C3%B6%C3%B0ull:-THOR's-HELIOS-Two-Streams-Radiative-Transfer-Physics-Module)
+
 
 #### Alternative: Using CMake
 Thor also provides a CMake script to try to configure the SM and find the libraries for CUDA and HDF5 automatically.
