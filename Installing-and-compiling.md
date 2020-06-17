@@ -124,6 +124,9 @@ If it fails, check the makefile variables output at the beginning of the compila
 #### Physics modules
 You can use your own physics modules by setting the path to the physics module in the local makefile configuration file `Makefile.conf`, see [How to add your own physics modules](physics_modules.org).
 
+
+#### Using the 
+
 #### Alternative: Using CMake
 Thor also provides a CMake script to try to configure the SM and find the libraries for CUDA and HDF5 automatically.
 
