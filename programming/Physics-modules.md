@@ -1,3 +1,16 @@
+THOR provides various physics modules (boundary layer, chemistry, double gray radiative transfer, two streams radiative transfer) as classes used in the physics module under `src/physics/managers/multi/`. Most code for physics is in `src/physics/modules/`.
+
+Look at the various classes in there to see how they are used. For a fully external physics module, have a look at the external Alfrodull two streams radiative transfer module. 
+
+
+
+# DEPRECATED
+
+As of July 2020, this way of compiling physics modules is deprecated. It can still be used by tinkering a bit with path's on makefile, but was deemed overly complicated for our use and not flexible enough. The structure still exists, modules are coded in the same way, but we add physics by adding physics classes directly instead of the separately compiled modules. 
+
+Contact us if you where using this structure and have a need for more detailed integration of physics. A plugin approach for physics modules could probably be added in the future if there is interest.
+
+*OLD CONTENT HERE*
 
 ## physical modules
 New physical behaviour can be implemented outside of the main dynamical core and plugged in as modules.
