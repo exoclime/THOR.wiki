@@ -27,10 +27,11 @@ It then runs various checks depending on the other debug flags enabled.
 #### binary comparison
 The debug tools can dump the intermediate state of arrays from the simulation for each timesteps. And then in next runs, compare the computed values to the ones in the stored files. This helps to check consistency when making code changes that shouldn't impact computation. 
 
+To use the binary comparison file:
+* enable debug tools, in `src/headers/debug.h`, uncomment `#define BENCHMARKING` 
 
 Dump the reference files:
-* enable debug tools, in `src/headers/debug.h`, uncomment `#define BENCHMARKING` 
-* enable writing of intermediate states. Uncomment `#define BENCHMARK_POINT_WRITE`
+* run THOR with the `--binwrite` option
 * the intermediate states go to the output directory, in the `ref` subdirectory.
 * the output files go now to the output directory, in the `write` subdirectory.
 * compile
@@ -38,8 +39,7 @@ Dump the reference files:
 this saves reference files to the reference path. 
 
 Then, apply the code changes you want to test, and enable dump comparison:
-* enable debug tools, in `src/headers/debug.h`, uncomment `#define BENCHMARKING` 
-* enable comparison of intermediate states. Uncomment `#define BENCHMARK_POINT_COMPARE`
+* run THOR with the `--bincompare` option
 * the intermediate states go to the output directory, in the `ref` subdirectory.
 * the output files go now to the output directory, in the `compare` subdirectory.
 * compile
