@@ -101,7 +101,7 @@ for debug build:
    $ make debug -j8
 ```
 
-* TRICK *
+### TRICK
 You can specify the SM number on the command line:
 ```sh
    $ make release -j8 SM=35
@@ -120,6 +120,10 @@ To show commands echoed
 If it fails, check the makefile variables output at the beginning of the compilation, it shows the variables and the path detected for h5, which is a common cause of issue during compilation.
 
 
+To get it to find the number of cores automatically:
+```sh
+   $ make -j $(nproc) release 
+```
 
 #### Physics modules
 You can use your own physics modules by setting the path to the physics module in the local makefile configuration file `Makefile.conf`, see [How to add your own physics modules](physics_modules.org).
@@ -134,17 +138,20 @@ Thor also provides a CMake script to try to configure the SM and find the librar
 
 CMake generates a makefile with the configuration options given and looks by itself for the installed libraries. Then, you can compile the makefile. 
 
-Create a build directory and move into it:
+Create a build directory and move into it. You can build a `debug` and `release` directory to build both version:
 ```sh
    $ mkdir build
-   $ cd build
+   $ mkdir build/release
+   $ cd build/release
 ```
-Generate the makefile (don't forget the two points at the end of the command, it tells cmake to look into the base folder for it's configuration file `CMakelist.txt`).
-This configures a built type, the relative path to the physics module from the root of THOR and the SM number:
+
+Generate the makefile (don't forget the two points `../../` at the end of the command, it tells cmake to look into the base folder for it's configuration file `CMakelist.txt`).
+This configures a built type and the SM number:
 
 ```sh
-   $ cmake -DMODULES_SRC=src/physics/managers/multi/ -DCMAKE_BUILD_TYPE=Release -DSM=61 ..
+   $ cmake -DCMAKE_BUILD_TYPE=Release -DSM=61 ../../
 ```
+Use `Debug` to build in debug.
 
 Compile:
 ```sh
