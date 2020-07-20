@@ -35,3 +35,16 @@ For example:
 $ python tools/slurm_batch_run.py -jn alf_wasp -n 3 -o ../thor-data/alf_wasp  ifile/alf_wasp_alf.thr
 `
 
+
+## Slurm  display jobs queue
+
+You can display the state of your job queue with
+
+`
+$ squeue -u <username>  
+`
+
+Or if you want some more info and more space to see the full job name:
+`
+$ squeue -u <username> -o  "%.18i %.9P %40j %.8u %.2t %.10M %.6D %R %C %e %E %X"  
+`
