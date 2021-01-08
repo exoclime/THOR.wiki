@@ -6,6 +6,7 @@
 
 [Running THOR](Running-THOR)
 * [Modifying initial conditions](Modifying-the-initial-conditions)
+* [Turning on Radiative Transfer](Initializing-Double-Grey-Radiative-Transfer)
 
 [Programming](Programming-guide)
 * [Git survival guide](Git-Survival-guide)
