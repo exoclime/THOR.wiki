@@ -27,4 +27,4 @@ Starting from the Held-Suarez benchmark test case which uses a Newtonian cooling
 7. `latf_lw`, if set to true, decreases the `kappa_lw` as a function of latitude, to the value `kappa_lw_pole` at the poles. This is meant to mimic the lower humidity near polar regions for Earth. Set `latf_lw = false` for now, since it won't make much sense in the tidally locked case. In the future, we might want to experiment with making this decrease away from the substellar-point, if we want to mimic the effect of lower humidity in colder regions.
 
   
-Also, make sure to set boundary_layer = true. This will default to using Rayleigh drag at the surface (same as in the benchmark you've been running). But without it, there will be no additional drag near the surface. You can also try using the LocalMixL model, if you'd like (but it's a bit more complicated).
+Also, make sure to set `boundary_layer = true`. This will default to using Rayleigh drag at the surface (same as in the benchmark you've been running). But without it, there will be no additional drag near the surface. 
