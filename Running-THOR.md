@@ -179,7 +179,7 @@ Options for `slurm_batch_run.py`:
  --pp                            run post-processing (advanced)
 ```
 
-Some specifics about the job queues on Ubelix. Submitting to the `gpu` partition, you have a limited number of jobs you can submit for EACH TYPE of GPU. See Ubelix documentation for specifics: https://hpc-unibe-ch.github.io/ (under SLURM / Job handling -> Partitions / QoS). You can submit additional jobs beyond the limit by adding the `-qos` flag when running `slurm_batch_run.py`, though these jobs may be preempted (booted off the node) by users in investor queues. If you have access to the investor queue, you can run additional jobs with the option `-par gpu-invest`. You can see details about which queues you have access to with the command:
+Some specifics about the job queues on Ubelix. Submitting to the `gpu` partition, you have a limited number of jobs you can submit for EACH TYPE of GPU. See Ubelix documentation for specifics: https://hpc-unibe-ch.github.io/ (under SLURM / Job handling -> Partitions / QoS). You can submit additional jobs beyond the limit by adding the `-qos` flag when running `slurm_batch_run.py`, though these jobs may be preempted (booted off the node) by users in investor queues. If you have access to the investor queue, you can run additional jobs with the option `-par gpu-invest`. Jobs submitted on the investor queue are subject to a group quota (I haven't figured out what this is yet). You can see details about which queues you have access to with the command:
 ```
 $ sacctmgr show assoc where user=$USER format=user%20,account%20,partition%16,qos%40,defaultqos%20
 ```
