@@ -1,7 +1,7 @@
 Starting from the Held-Suarez benchmark test case which uses a Newtonian cooling scheme, these are the changes you need to make to enable the double-grey radiative transfer module. The file to be modified is `ifile/earth_sync.thr`.
 
 1. First, remove the Held-Suarez benchmark setup by changing `core_benchmark = NoBenchmark`.
-2. Then, set `radiative_transfer = true` and `surface = true`. If `surface = false`, the solar radiation passes through the atmosphere and out the bottom.
+2. Then, set `radiative_transfer = true` and `surface = true` (if you're modeling terrestrial planets). If `surface = false`, the solar radiation passes through the atmosphere and out the bottom.
 3. Then there are several parameters for the radiative transfer and orbital properties that must be set. Check everything that is in the "Radiative transfer options" and "Insolation (orbit + spin-state) parameters" sections. In particular:
 
    - albedo: this is the fraction of incident star-light removed from the top of the atmosphere (the surface has zero albedo at the moment).
