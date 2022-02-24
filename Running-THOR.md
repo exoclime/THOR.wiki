@@ -138,8 +138,52 @@ do
 done
 ```
 
-
 See `slurm_batch_run.py` for a Python script doing the same in one script.
+
+#### Using `slurm_batch_run.py` for easier job submission
+ 
+The python script `THOR/tools/slurm_batch_run.py` can be executed on the command line to create and submit jobs to a slurm scheduler. The options are sometimes specific to the Ubelix cluster at UniBe (but can be customized for different systems, depending on your needs).
+
+Basic execution looks like:
+```
+$ python3 tools/slurm_batch_run.py <config file> -n <number of dependent jobs> -jn <descriptive identifier> <other options>
+```
+
+But first you should create a file called `slurm.cfg` in your THOR directory, that contains the following settings:
+```sh
+[DEFAULTS]
+# working directory where slurm is run from
+working_dir = <path to thor>
+# email address to send slurm report to
+user_email = <your email>
+# where to log data in
+log_dir = <path to a directory for slurm logs (you must create one first or jobs will mysteriously vanish!)>
+# slurm resource request
+gpu_key = <name of gpu type, for example: gpu:gtx1080ti:1>
+# slurm partition
+partition = <name of default partition to submit to, for example: gpu-invest>
+```
+This file above sets the defaults used by `slurm_batch_run.py`.
+
+Options for `slurm_batch_run.py`:
+```sh
+ -n / --num_jobs <N>             number of dependent jobs (each dependent on the previous)
+ -jn / --job_name <string>       descriptive name of job (for your own reference) 
+ -o / --output <string>          specify output directory for THOR
+ -d / --dependency <N>           run after job id given here
+ -par / --partition <string>     name of partition to submit to
+ -qos / --qos_preempt            add quality of service argument `job_gpu_preempt` (Ubelix specific, only with `gpu` partition)
+ -g / --gpu_type                 gpu identifier (on Ubelix, these are `gtx1080ti`, `rtx2080ti`, `rtx3090`, and `teslaP100`
+ -p / --prof                     run profiler on job (advanced)
+ -r / --report                   run reporting code at end of sim (advanced)
+ --pp                            run post-processing (advanced)
+```
+
+Some specifics about the job queues on Ubelix. Submitting to the `gpu` partition, you have a limited number of jobs you can submit for EACH TYPE of GPU. See Ubelix documentation for specifics: https://hpc-unibe-ch.github.io/ (under SLURM / Job handling -> Partitions / QoS). You can submit additional jobs beyond the limit by adding the `-qos` flag when running `slurm_batch_run.py`, though these jobs may be preempted (booted off the node) by users in investor queues. If you have access to the investor queue, you can run additional jobs with the option `-par gpu-invest`. Jobs submitted on the investor queue are subject to a group quota (I haven't figured out what this is yet). You can see details about which queues you have access to with the command:
+```
+$ sacctmgr show assoc where user=$USER format=user%20,account%20,partition%16,qos%40,defaultqos%20
+```
+
 
 ### Results
 
