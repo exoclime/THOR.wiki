@@ -126,7 +126,7 @@ To get it to find the number of cores automatically:
 ```
 
 #### Physics modules
-You can use your own physics modules by setting the path to the physics module in the local makefile configuration file `Makefile.conf`, see [How to add your own physics modules](physics_modules.org).
+You can use your own physics modules by setting the path to the physics module in the local makefile configuration file `Makefile.conf`, see [How to add your own physics modules](Physics-modules).
 
 
 #### Using the Álfröðull (C++ rendering of the HELIOS wavelength dependent radiative transfer) model
