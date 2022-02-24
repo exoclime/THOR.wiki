@@ -1,1 +1,1 @@
-[June 2020](repo_benchmarks_jun2020_figures/)
+[June 2020](https://github.com/exoclime/THOR/wiki/repo_benchmarks_jun2020_figures/)
