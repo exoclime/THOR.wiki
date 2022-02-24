@@ -1,1 +1,1 @@
-[June 2020](https://github.com/exoclime/THOR/wiki/repo_benchmarks_jun2020_figures/)
+[June 2020](https://github.com/exoclime/THOR/wiki/repo_benchmarks_jun2020_figures/earth_rt_mask_streamf_ver_i60_l60.pdf)
