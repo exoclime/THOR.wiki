@@ -1,4 +1,3 @@
-# Benchmarking the code in time
 (In progress)
 
 To ensure that developments to the code do not case the whole thing to regress, I describe some of the benchmarking procedures that can and should be used.
