@@ -1,1 +1,1 @@
-[June 2020](/repo_benchmarks_jun2020_figures/)
+[June 2020](repo_benchmarks_jun2020_figures/)
