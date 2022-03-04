@@ -1,6 +1,6 @@
 (In progress)
 
-To ensure that developments to the code do not case the whole thing to regress, I describe some of the benchmarking procedures that can and should be used.
+To ensure that developments to the code do not cause the whole thing to regress, I describe some of the benchmarking procedures that can and should be used.
 
 ## repo_benchmark_figures
 * Every six months or so, run the THORtestrunner.py with option "-t repo_benchmarks". This will run a set of simulations that have been tested and published before. It takes a few days to run on a single GPU, depending on the GPU. 
